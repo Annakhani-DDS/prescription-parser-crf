@@ -2,3 +2,4 @@ python-crfsuite
 nltk
 scikit-learn
 pandas
+seqeval
