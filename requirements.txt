@@ -1,0 +1,4 @@
+python-crfsuite
+nltk
+scikit-learn
+pandas
